@@ -1,0 +1,10 @@
+REPORTE ACO - PROBLEMA DEL VIAJERO (TSP)
+Dataset: wg59_xy (59 ciudades)
+Nodo inicial: 8 (aleatorio)
+Parametros: hormigas=50, iteraciones=300, alfa=1.00, beta=3.00, rho=0.10, 2-opt=True, semilla=1196148151
+Longitud de la mejor ruta: 1013.0617
+Encontrada en la iteracion: 51 de 300
+Tiempo de ejecucion: 0.90 s
+Ruta: 8 -> 54 -> 14 -> 37 -> 10 -> 9 -> 52 -> 27 -> 38 -> 4 -> 25 -> 56 -> 2 -> 22 -> 40 -> 49 -> 3 -> 47 -> 6 -> 42 -> 41 -> 23 -> 31 -> 17 -> 36 -> 48 -> 59 -> 16 -> 20 -> 44 -> 33 -> 5 -> 53 -> 12 -> 58 -> 7 -> 55 -> 13 -> 11 -> 28 -> 57 -> 29 -> 15 -> 1 -> 21 -> 18 -> 26 -> 51 -> 50 -> 24 -> 46 -> 43 -> 35 -> 19 -> 39 -> 34 -> 32 -> 30 -> 45 -> 8
+Aviso de datos: Línea 1 ignorada: # wg59_xy.txt
+Aviso de datos: Línea 2 ignorada: #

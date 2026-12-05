@@ -1,0 +1,8 @@
+REPORTE ACO - PROBLEMA DEL VIAJERO (TSP)
+Dataset: att48 (48 ciudades)
+Nodo inicial: 15 (aleatorio)
+Parametros: hormigas=50, iteraciones=300, alfa=1.00, beta=3.00, rho=0.10, 2-opt=True, semilla=2035647411
+Longitud de la mejor ruta: 33523.7085
+Encontrada en la iteracion: 27 de 300
+Tiempo de ejecucion: 0.66 s
+Ruta: 15 -> 12 -> 11 -> 13 -> 25 -> 14 -> 23 -> 3 -> 22 -> 16 -> 41 -> 34 -> 29 -> 2 -> 26 -> 4 -> 35 -> 45 -> 10 -> 24 -> 42 -> 5 -> 48 -> 39 -> 32 -> 21 -> 47 -> 20 -> 33 -> 46 -> 36 -> 30 -> 43 -> 17 -> 27 -> 19 -> 37 -> 6 -> 28 -> 7 -> 18 -> 44 -> 31 -> 38 -> 8 -> 1 -> 9 -> 40 -> 15

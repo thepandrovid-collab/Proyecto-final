@@ -1,0 +1,15 @@
+REPORTE ACO - PROBLEMA DEL VIAJERO (TSP)
+Dataset: uk12_xy (12 ciudades)
+Nodo inicial: 6 (aleatorio)
+Parametros: hormigas=50, iteraciones=300, alfa=1.00, beta=3.00, rho=1.00, 2-opt=True, semilla=2117896921
+Longitud de la mejor ruta: 1872.7806
+Encontrada en la iteracion: 2 de 300
+Tiempo de ejecucion: 0.13 s
+Ruta: 6 -> 2 -> 9 -> 11 -> 7 -> 4 -> 12 -> 8 -> 3 -> 5 -> 10 -> 1 -> 6
+Aviso de datos: Línea 1 ignorada: #  uk12_dist.coord.txt
+Aviso de datos: Línea 2 ignorada: #  created by TABLE_IO.F90
+Aviso de datos: Línea 4 ignorada: #
+Aviso de datos: Línea 5 ignorada: #  Spatial dimension M =        2
+Aviso de datos: Línea 6 ignorada: #  Number of points N =       12
+Aviso de datos: Línea 7 ignorada: #  EPSILON (unit roundoff) =   0.222045E-15
+Aviso de datos: Línea 8 ignorada: #
